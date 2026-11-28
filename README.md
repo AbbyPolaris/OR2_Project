@@ -243,7 +243,7 @@ Operations Research II Project
 
 Developed by:
 
-- Aylin Ayati
+- Aylin Ayati Afin
 - Erfan Bidmeshki
 - Kayrod Donyadide
 - Abbas Ebrahimi
