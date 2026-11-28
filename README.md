@@ -245,7 +245,7 @@ Developed by:
 
 - Aylin Ayati Afin
 - Erfan Bidmeshki
-- Kayrod Donyadide
+- Amirabas Donyadide
 - Abbas Ebrahimi
 
 ---
